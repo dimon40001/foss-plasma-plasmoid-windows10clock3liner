@@ -1,0 +1,25 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [          
+        ],
+        "Category": "Date and Time",
+        "Description": "Windows10 3-liner clock",
+        "EnabledByDefault": true,
+        "FormFactors": [
+            "tablet",
+            "handset",
+            "desktop"
+        ],
+        "Icon": "preferences-system-time",
+        "Id": "com.df.plasma.clock3line",
+        "License": "GPL-2.0+",
+        "Name": "Windows10 clock"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Category": "utilities",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.time",
+        "org.kde.plasma.date"
+    ]
+}
